@@ -26,7 +26,7 @@ jobs:
 
       - name: Run tests
         env:
-          SPRING_DATASOURCE_URL: jdbc:postgresql://20.42.109.216:5432/hbsgooldb
+          SPRING_DATASOURCE_URL: jdbc:postgresql://100.59.206.24:5432/hbsgooldb
           SPRING_DATASOURCE_USERNAME: ${{ secrets.DB_USER }}
           SPRING_DATASOURCE_PASSWORD: ${{ secrets.DB_PASS }}
         run: mvn -B test
